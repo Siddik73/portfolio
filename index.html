@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Rivera, senior full-stack developer portfolio showcasing services, selected projects, and contact details." />
+  <title>Alex Rivera | Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" aria-label="Primary site header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="nav__logo" href="#home" aria-label="Alex Rivera portfolio home">Portfolio</a>
+      <button class="nav__toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__list" id="primary-menu">
+        <li><a class="nav__link" href="#home">Home</a></li>
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#skills">Skills</a></li>
+        <li><a class="nav__link" href="#projects">Projects</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+        <li><a class="btn btn--small" href="#contact">Hire Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__content container">
+        <p class="eyebrow">Available for select freelance work</p>
+        <h1 id="hero-title">Alex Rivera</h1>
+        <p class="hero__subtitle" data-typing-text="Senior Full-Stack Developer">Senior Full-Stack Developer</p>
+        <ul class="social-list" aria-label="Social media profiles">
+          <li><a href="https://github.com/" aria-label="GitHub profile"><i aria-hidden="true">&lt;/&gt;</i></a></li>
+          <li><a href="https://www.linkedin.com/" aria-label="LinkedIn profile"><i aria-hidden="true">in</i></a></li>
+          <li><a href="https://dribbble.com/" aria-label="Dribbble profile"><i aria-hidden="true">◎</i></a></li>
+          <li><a href="https://x.com/" aria-label="X social profile"><i aria-hidden="true">↗</i></a></li>
+        </ul>
+        <div class="hero__actions" aria-label="Primary calls to action">
+          <a class="btn" href="#contact">Hire Me</a>
+          <a class="btn btn--ghost" href="#projects">View Work</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="Scroll to about section">⌄</a>
+    </section>
+
+    <section class="section section--light" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about__media">
+          <figure class="profile-card">
+            <img src="assets/profile.svg" alt="Illustrated portrait of Alex Rivera wearing glasses and a blazer" />
+            <figcaption>Problem solver, builder, mentor.</figcaption>
+          </figure>
+        </div>
+        <div class="about__content">
+          <p class="section-kicker">About</p>
+          <h2 id="about-title">About Me</h2>
+          <p>
+            With over 8 years of experience in the digital trenches, I specialize in crafting SPAs, scalable web architectures, and human-centered product experiences that do not just work—they perform.
+          </p>
+          <p>
+            My journey began with curiosity for how pixels become platforms, evolving into a career focused on high-performance full-stack development, clean code, and pragmatic design systems.
+          </p>
+          <div class="stats" aria-label="Professional highlights">
+            <div><strong>8+</strong><span>Years Experience</span></div>
+            <div><strong>120+</strong><span>Projects Delivered</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading section-heading--center">
+          <p class="section-kicker">Services</p>
+          <h2 id="skills-title">Core Expertise</h2>
+          <p>Leveraging a modern technology stack to build the future of the web.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card" style="--icon-color: #ffb17d">
+            <i aria-hidden="true">HTML</i>
+            <h3>Modern UI/UX</h3>
+            <p>Semantic HTML and advanced CSS for accessible, responsive, fast interfaces with refined motion.</p>
+          </article>
+          <article class="skill-card" style="--icon-color: #f59e0b">
+            <i aria-hidden="true">JS</i>
+            <h3>JavaScript ES6+</h3>
+            <p>Robust client-side applications using asynchronous code and performance-first patterns.</p>
+          </article>
+          <article class="skill-card" style="--icon-color: #38bdf8">
+            <i aria-hidden="true">⚛</i>
+            <h3>React Ecosystem</h3>
+            <p>Reusable components, state management, and maintainable front-end architecture.</p>
+          </article>
+          <article class="skill-card" style="--icon-color: #22c55e">
+            <i aria-hidden="true">API</i>
+            <h3>Node.js Backend</h3>
+            <p>Secure REST and GraphQL APIs with Express, databases, and cloud-ready deployment.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading section-heading--split">
+          <div>
+            <p class="section-kicker">Portfolio</p>
+            <h2 id="projects-title">Selected Works</h2>
+            <p>A showcase of passion projects and professional engineering.</p>
+          </div>
+          <a class="text-link" href="#contact">View Archive →</a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <img src="assets/project-dashboard.svg" alt="Analytics dashboard project thumbnail with charts and code panels" />
+            <div class="project-card__overlay">
+              <h3>Modern UI/UX</h3>
+              <div>
+                <a href="https://github.com/" aria-label="Modern UI/UX source code">Code</a>
+                <a href="#home" aria-label="Modern UI/UX live site">Live</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/project-mobile.svg" alt="Mobile application project thumbnail with purple interface" />
+            <div class="project-card__overlay">
+              <h3>JavaScript ES6+</h3>
+              <div>
+                <a href="https://github.com/" aria-label="JavaScript ES6+ source code">Code</a>
+                <a href="#home" aria-label="JavaScript ES6+ live site">Live</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/project-analytics.svg" alt="Light analytics web app thumbnail with charts and metrics" />
+            <div class="project-card__overlay">
+              <h3>Analytics View</h3>
+              <div>
+                <a href="https://github.com/" aria-label="Analytics View source code">Code</a>
+                <a href="#home" aria-label="Analytics View live site">Live</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div class="contact__copy">
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title">Get in touch</h2>
+          <p>Have a vision for a project? I am currently available for freelance opportunities and senior engineering roles. Let’s discuss how we can build something extraordinary together.</p>
+          <address>
+            <a href="https://maps.google.com/?q=San+Francisco,+CA">📍 San Francisco, CA</a>
+            <a href="mailto:alex.rivera@dev.com">✉ alex.rivera@dev.com</a>
+          </address>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" placeholder="Alex Smith" autocomplete="name" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" placeholder="alex@company.com" autocomplete="email" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <p class="form-status" aria-live="polite"></p>
+          <button class="btn" type="submit">Send Message <span aria-hidden="true">▷</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="nav__logo" href="#home">Portfolio</a>
+      <p>© 2026 Portfolio. All rights reserved.</p>
+      <ul class="footer__links" aria-label="Footer links">
+        <li><a href="#home">Privacy Policy</a></li>
+        <li><a href="#home">Terms</a></li>
+        <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+        <li><a href="https://github.com/">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
